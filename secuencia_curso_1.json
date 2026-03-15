@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "steps": [
+    {
+      "type": "position",
+      "label": "Paso 1",
+      "x": 140,
+      "y": 498,
+      "wait": 5.0
+    },
+    {
+      "type": "position",
+      "label": "Paso 2",
+      "x": 848,
+      "y": 670,
+      "wait": 5.0
+    },
+    {
+      "type": "position",
+      "label": "Paso 3",
+      "x": 93,
+      "y": 272,
+      "wait": 3.0
+    }
+  ]
+}

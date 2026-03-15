@@ -1,0 +1,24 @@
+# Entorno virtual
+venv/
+
+# Builds de PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuración local del usuario (coordenadas, rutas locales)
+curso_automatizador_config.json
+
+# Imágenes de plantilla capturadas en local
+*_template.png
+
+# Logs e info de PyInstaller
+*.log
+warn-*.txt
+xref-*.html
